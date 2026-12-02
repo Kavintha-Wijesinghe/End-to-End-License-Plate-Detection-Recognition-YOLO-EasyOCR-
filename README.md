@@ -1,4 +1,15 @@
-# End-to-End-Automatic-License-Plate-Recognition-(YOLOv9-EasyOCR)-
+# Automatic License Plate Recognition | Computer Vision & OCR
+
+An image and video processing project that localizes license plates with YOLO and extracts text with EasyOCR. The repository includes example output images and a demonstration GIF.
+
+## Project scope
+
+Potential applications include authorized parking and fleet workflows. Accuracy, throughput and deployment performance have not been independently measured. The original documentation refers to multiple YOLO versions; verify model compatibility before installation.
+
+The implementation notes below describe the original project. Setup and live performance have not been independently retested during this documentation update.
+
+---
+
 
 **Technologies**: Python, YOLOv9, EasyOCR, OpenCV, PyTorch
 
