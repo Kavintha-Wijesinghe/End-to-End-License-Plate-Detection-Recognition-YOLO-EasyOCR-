@@ -1,5 +1,22 @@
 # Automatic License Plate Recognition | Computer Vision & OCR
 
+**Engineering portfolio | Detection, OCR and structured text extraction.**
+
+## Project at a glance
+
+```mermaid
+flowchart LR
+    A["Images or video"] --> B["YOLO detection and crop"] --> C["EasyOCR and annotated output"]
+```
+
+*High-level workflow derived from the project documentation, not a runtime trace.*
+
+## Scope and validation
+
+Model version and weights compatibility require verification; use only authorized imagery. Existing implementation and setup notes are retained below. No new performance measurements are claimed.
+
+---
+
 An image and video processing project that localizes license plates with YOLO and extracts text with EasyOCR. The repository includes example output images and a demonstration GIF.
 
 ## Project scope
